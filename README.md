@@ -25,4 +25,4 @@ Expected: four accepted rows, one rejected line, HTTP 200/401/403 counts, and on
 - Report access-denial clusters as triage candidates, not definite attacks.
 - [Integration roadmap](docs/integration.md)
 
-This is newly reconstructed, AI-assisted portfolio code. Synthetic fixture results are not production telemetry. MongoDB and Elasticsearch ingestion are planned, not currently implemented.
+This is newly reconstructed portfolio code. Synthetic fixture results are not production telemetry. MongoDB and Elasticsearch ingestion are planned, not currently implemented.
