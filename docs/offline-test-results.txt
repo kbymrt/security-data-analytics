@@ -1,0 +1,9 @@
+test_invalid (test_analyze.Tests.test_invalid) ... ok
+test_parameterization (test_analyze.Tests.test_parameterization) ... ok
+test_query_elided (test_analyze.Tests.test_query_elided) ... ok
+test_report (test_analyze.Tests.test_report) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.004s
+
+OK
